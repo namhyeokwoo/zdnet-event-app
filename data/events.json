@@ -1,384 +1,11 @@
 {
   "source_article": {
-    "url": "https://zdnet.co.kr/view/?no=20261122143759",
-    "title": "[ZD브리핑] 삼성, 이번주 임원인사·조직개편...국회서 AI글래스 악용 방지 논의",
-    "published_at": "2026-11-22T14:39:00+09:00"
+    "url": "https://zdnet.co.kr/view/?no=20261129143409",
+    "title": "[ZD브리핑] SK하이닉스·엔비디아 미래는?",
+    "published_at": "2026-11-29T17:30:00+09:00"
   },
-  "generated_at": "2026-11-22T18:37:07.769785+00:00",
+  "generated_at": "2026-11-30T03:53:40.209340+00:00",
   "events": [
-    {
-      "id": "zdb-20251109-15",
-      "title": "한국당뇨협회 '블루써클 챌린지' 캠페인",
-      "organizer": "한국당뇨협회",
-      "start_at": "2025-11-10",
-      "end_at": "2025-11-28",
-      "time": null,
-      "location": null,
-      "description": "세계 당뇨병의 날을 맞아 혈당·체중 관리 습관 개선을 독려하는 온라인 캠페인을 진행한다.",
-      "tags": [
-        "헬스케어",
-        "한국당뇨협회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251109112417",
-      "created_at": "2026-08-05T05:36:02.316490+00:00"
-    },
-    {
-      "id": "zdb-20251116-01",
-      "title": "이재명 대통령 아프리카·중동 순방",
-      "organizer": "대통령실",
-      "start_at": "2025-11-17",
-      "end_at": "2025-11-26",
-      "time": null,
-      "location": "남아프리카공화국·아랍에미리트 등",
-      "description": "이재명 대통령이 G20 정상회의 참석을 계기로 아프리카·중동 순방에 나서며, 이재용 삼성전자 회장 등 재계 총수들이 동행할 예정이다.",
-      "tags": [
-        "공공정책",
-        "삼성전자",
-        "현대차그룹",
-        "한화그룹"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251116122703",
-      "created_at": "2026-08-05T05:36:54.023444+00:00"
-    },
-    {
-      "id": "zdb-20251116-09",
-      "title": "2025 던전앤파이터 페스티벌",
-      "organizer": "넥슨",
-      "start_at": "2025-11-22",
-      "end_at": "2025-11-23",
-      "time": null,
-      "location": "일산 킨텍스",
-      "description": "넥슨이 '던전앤파이터' IP 기반 팬 행사를 열고 '디레지에' 레이드 업데이트 등 향후 계획을 공개한다.",
-      "tags": [
-        "게임",
-        "넥슨"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251116122703",
-      "created_at": "2026-08-05T05:36:54.023444+00:00"
-    },
-    {
-      "id": "zdb-20251123-15",
-      "title": "2025 크리스마스 미디어데이",
-      "organizer": "배스킨라빈스",
-      "start_at": "2025-11-24",
-      "end_at": null,
-      "time": "10:00",
-      "location": "서울 논현로 워크샵 by 배스킨라빈스",
-      "description": "배스킨라빈스가 크리스마스 테마 '홀리데이 판타지'를 콘셉트로 신규 케이크와 신제품을 공개하는 미디어데이를 개최한다.",
-      "tags": [
-        "식품",
-        "배스킨라빈스"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-16",
-      "title": "대한민국 의료관광의 미래와 활성화 방안 공청회",
-      "organizer": "서울특별시의사회",
-      "start_at": "2025-11-24",
-      "end_at": null,
-      "time": "15:00",
-      "location": "국회의원회관 제1간담회실",
-      "description": "전현희 의원실 주최로 의료관광 활성화 방안을 논의하는 공청회가 열린다.",
-      "tags": [
-        "의료관광",
-        "공공정책",
-        "국회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-08",
-      "title": "2025 미래 IT 전략 – 인공지능 데이터센터(AIDC) 컨퍼런스",
-      "organizer": "한국컴퓨팅산업협회",
-      "start_at": "2025-11-25",
-      "end_at": null,
-      "time": null,
-      "location": "서울 코엑스",
-      "description": "AIDC 표준화, AI 클라우드, GPU 활용, 전력·냉각 기술 등 차세대 데이터센터 전략을 다루는 컨퍼런스가 열린다.",
-      "tags": [
-        "AI",
-        "데이터센터",
-        "클라우드"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-09",
-      "title": "오픈K클라우드 데브데이 2025",
-      "organizer": "오픈K클라우드 커뮤니티",
-      "start_at": "2025-11-25",
-      "end_at": null,
-      "time": null,
-      "location": "서울 ST센터",
-      "description": "AI 반도체 클라우드 플랫폼 구축·최적화 기술 개발 사업의 첫 공식 기술 교류 행사가 열린다.",
-      "tags": [
-        "클라우드",
-        "AI반도체"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-17",
-      "title": "K-의료데이터 기반 AI 헬스케어 미래전략 세미나",
-      "organizer": "국회 K-헬스케어·웰다잉 포럼",
-      "start_at": "2025-11-25",
-      "end_at": null,
-      "time": "10:00",
-      "location": "국회의원회관 제2소회의실",
-      "description": "의료데이터와 AI 실증환경, 디지털 재활치료 등 AI 헬스케어 미래전략을 논의하는 정기 세미나가 열린다.",
-      "tags": [
-        "AI",
-        "헬스케어",
-        "국회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-02",
-      "title": "2025년 전기차리더스포럼",
-      "organizer": "한국전기자동차협회",
-      "start_at": "2025-11-26",
-      "end_at": null,
-      "time": null,
-      "location": "국회의원회관 대회의실",
-      "description": "국회 기후에너지환경노동위원회 주최로 탄소중립과 전기차 대전환을 주제로 정부·산·학·연이 참여하는 포럼이 열린다.",
-      "tags": [
-        "전기차",
-        "친환경",
-        "국회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-03",
-      "title": "KT 사외이사 예비후보 접수 마감",
-      "organizer": "KT",
-      "start_at": "2025-11-26",
-      "end_at": null,
-      "time": null,
-      "location": null,
-      "description": "KT 이사회가 미래기술·ESG·회계·경영 분야 사외이사 예비후보 접수를 26일까지 진행한다.",
-      "tags": [
-        "통신",
-        "지배구조",
-        "KT"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-10",
-      "title": "AI G3 강국 신기술 전략 조찬 포럼",
-      "organizer": "정동영·최형두 의원실",
-      "start_at": "2025-11-26",
-      "end_at": null,
-      "time": null,
-      "location": "국회의원회관",
-      "description": "김민표 두산로보틱스 대표가 기조발제를 맡아 AI 3대 강국 도약 전략을 논의하는 조찬 포럼이 열린다.",
-      "tags": [
-        "AI",
-        "국회",
-        "두산로보틱스"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-14",
-      "title": "교촌 '소싯(SAUCIT)' 미디어 시식 행사",
-      "organizer": "교촌에프앤비",
-      "start_at": "2025-11-26",
-      "end_at": "2025-11-27",
-      "time": null,
-      "location": "교촌에프앤비 판교 사옥",
-      "description": "교촌이 새로운 델리 브랜드 '소싯'을 공개하는 미디어 시식 행사를 판교 사옥에서 연다.",
-      "tags": [
-        "식품",
-        "교촌에프앤비"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-01",
-      "title": "K스틸법·석화지원법 국회 본회의 처리",
-      "organizer": "국회",
-      "start_at": "2025-11-27",
-      "end_at": null,
-      "time": null,
-      "location": "국회",
-      "description": "철강산업 경쟁력 강화 특별법(K스틸법)과 석유화학산업 경쟁력 강화 특별법(석화지원법)이 27일 국회 본회의 통과를 앞두고 있다.",
-      "tags": [
-        "공공정책",
-        "철강",
-        "석유화학",
-        "국회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-04",
-      "title": "'나 혼자만 레벨업: 어라이즈 오버드라이브' 출시",
-      "organizer": "넷마블",
-      "start_at": "2025-11-27",
-      "end_at": null,
-      "time": null,
-      "location": null,
-      "description": "넷마블이 PC·콘솔용 액션게임 '나 혼자만 레벨업: 어라이즈 오버드라이브'를 스팀과 엑스박스에서 출시한다.",
-      "tags": [
-        "게임",
-        "넷마블"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-05",
-      "title": "'드래곤플라이트2' 출시",
-      "organizer": "플레이위드코리아",
-      "start_at": "2025-11-27",
-      "end_at": null,
-      "time": null,
-      "location": null,
-      "description": "플레이위드코리아가 모바일 슈팅 게임 '드래곤플라이트'의 공식 후속작 '드래곤플라이트2'를 출시한다.",
-      "tags": [
-        "게임",
-        "플레이위드코리아"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-06",
-      "title": "장현국 넥써쓰 대표 자본시장법 위반 2심 선고",
-      "organizer": "서울고등법원",
-      "start_at": "2025-11-27",
-      "end_at": null,
-      "time": null,
-      "location": "서울고등법원",
-      "description": "위믹스 유통량 조작 의혹으로 기소된 장현국 넥써쓰 대표에 대한 자본시장법 위반 혐의 2심 선고가 진행된다.",
-      "tags": [
-        "가상자산",
-        "게임",
-        "넥써쓰",
-        "위메이드"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-11",
-      "title": "바이브 에이전트 데이 2025",
-      "organizer": null,
-      "start_at": "2025-11-28",
-      "end_at": null,
-      "time": null,
-      "location": "서울 이태원",
-      "description": "'AI 검색의 시대, AI와 소비자의 언어를 잇는 마케터'를 주제로 AI 기반 마케팅 전략을 공유하는 행사가 열린다.",
-      "tags": [
-        "AI",
-        "마케팅"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-12",
-      "title": "코리아 핀테크 위크 2025",
-      "organizer": null,
-      "start_at": "2025-11-28",
-      "end_at": null,
-      "time": null,
-      "location": "서울 양재 aT센터",
-      "description": "핀테크 산업 관련 전시·세미나가 진행되는 행사로, IBM의 AI·양자컴퓨팅 브리핑 세션도 이곳에서 열린다.",
-      "tags": [
-        "핀테크",
-        "금융"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-13",
-      "title": "IBM AI·양자컴퓨팅 브리핑 세션",
-      "organizer": "IBM",
-      "start_at": "2025-11-28",
-      "end_at": null,
-      "time": null,
-      "location": "서울 양재 aT센터",
-      "description": "IBM이 코리아 핀테크 위크 2025 현장에서 AI와 양자컴퓨팅의 금융 서비스 활용 사례를 소개하는 브리핑을 진행한다.",
-      "tags": [
-        "AI",
-        "양자컴퓨팅",
-        "금융",
-        "IBM"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-18",
-      "title": "중증 혈액암 더 나은 내일을 위한 정책토론회",
-      "organizer": "이주영 의원실·대한혈액학회",
-      "start_at": "2025-11-28",
-      "end_at": null,
-      "time": "10:00",
-      "location": "국회의원회관 제3세미나실",
-      "description": "중증 혈액암 치료 현황과 혁신치료제 신속 등재 필요성을 논의하는 정책토론회가 열린다.",
-      "tags": [
-        "헬스케어",
-        "제약",
-        "국회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251123-19",
-      "title": "편의점 안전상비약 정책 토론회",
-      "organizer": "한지아 의원실·안전상비약 시민네트워크",
-      "start_at": "2025-11-28",
-      "end_at": null,
-      "time": "14:00",
-      "location": "국회의원회관",
-      "description": "국내 생산 중단 해열제 교체와 안전상비약 품목 추가 지정을 논의하는 정책 토론회가 열린다.",
-      "tags": [
-        "헬스케어",
-        "제약",
-        "국회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
     {
       "id": "zdb-20251123-07",
       "title": "블루아카이브 출시 4주년 페스티벌",
@@ -4999,6 +4626,401 @@
       "source": "zdbriefing",
       "source_url": "https://zdnet.co.kr/view/?no=20261122143759",
       "created_at": "2026-11-22T18:37:07.769584+00:00"
+    },
+    {
+      "id": "zdb-20261129-07",
+      "title": "국회 예산결산특별위원회 심사 마감",
+      "organizer": "국회 예산결산특별위원회",
+      "start_at": "2026-11-30",
+      "end_at": null,
+      "time": null,
+      "location": "국회",
+      "description": "국회법에 따라 예산결산특별위원회가 2027년도 예산안 심사를 마쳐야 하는 날입니다.",
+      "tags": [
+        "공공",
+        "국회",
+        "예산"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-08",
+      "title": "예결위 전체회의 예산안 의결 여부 결정",
+      "organizer": "국회 예산결산특별위원회",
+      "start_at": "2026-11-30",
+      "end_at": null,
+      "time": null,
+      "location": "국회",
+      "description": "예결위 전체회의에서 미래대응기금 등 쟁점 사업에 대한 예산안 의결 여부를 결정할 예정입니다.",
+      "tags": [
+        "공공",
+        "국회",
+        "예산"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-09",
+      "title": "LG유플러스 5G 단독모드(SA) 전국망 상용화",
+      "organizer": "LG유플러스",
+      "start_at": "2026-11-30",
+      "end_at": null,
+      "time": null,
+      "location": null,
+      "description": "LG유플러스가 LTE 코어망을 사용하지 않는 5G 단독모드 전국망 상용화에 나섭니다.",
+      "tags": [
+        "통신",
+        "LG유플러스",
+        "5G"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-13",
+      "title": "AWS 리인벤트(re:Invent) 2026",
+      "organizer": "아마존웹서비스(AWS)",
+      "start_at": "2026-11-30",
+      "end_at": "2026-12-04",
+      "time": null,
+      "location": "미국 라스베이거스",
+      "description": "AWS가 AI, 클라우드 인프라, 보안 등을 주제로 2200개 이상의 세션이 진행되는 연례 글로벌 클라우드 컨퍼런스를 개최합니다.",
+      "tags": [
+        "클라우드",
+        "AI",
+        "AWS"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-15",
+      "title": "쉴드 국내 첫 기자간담회",
+      "organizer": "쉴드",
+      "start_at": "2026-11-30",
+      "end_at": null,
+      "time": null,
+      "location": "서울 한국프레스센터",
+      "description": "미국 AI 방산 기술 기업 쉴드가 AI 기반 자율비행 기술과 한국 시장 진출 전략을 소개하는 국내 첫 기자간담회를 개최합니다.",
+      "tags": [
+        "AI",
+        "방산",
+        "쉴드"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-01",
+      "title": "젠슨 황 엔비디아 CEO, 美 연방 하원 청문회 출석",
+      "organizer": "미국 연방 하원",
+      "start_at": "2026-12-01",
+      "end_at": null,
+      "time": null,
+      "location": "미국",
+      "description": "젠슨 황 엔비디아 CEO가 중국 스파이 연루 의혹과 반도체 중국 유출 의혹에 대해 미국 하원 청문회에서 비공개 진술할 예정입니다.",
+      "tags": [
+        "반도체",
+        "AI",
+        "엔비디아"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-05",
+      "title": "EU 하이브리드차 세이프가드 잠정조치 시행",
+      "organizer": "유럽연합(EU)",
+      "start_at": "2026-12-01",
+      "end_at": "2027-06-18",
+      "time": null,
+      "location": "유럽연합",
+      "description": "EU가 하이브리드차에 대한 긴급수입제한조치를 시행해 한국산 하이브리드차의 무관세 수입 물량을 6만7924대로 제한합니다.",
+      "tags": [
+        "자동차",
+        "현대차",
+        "기아",
+        "EU"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-10",
+      "title": "SK텔레콤 5G 단독모드(SA) 전국망 상용화",
+      "organizer": "SK텔레콤",
+      "start_at": "2026-12-01",
+      "end_at": null,
+      "time": null,
+      "location": null,
+      "description": "SK텔레콤이 5G 단독모드 전국망 상용화에 나서며 국내 통신 3사 모두 5G SA 서비스를 제공하게 됩니다.",
+      "tags": [
+        "통신",
+        "SK텔레콤",
+        "5G"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-14",
+      "title": "AWS 리인벤트 2026 기조연설",
+      "organizer": "아마존웹서비스(AWS)",
+      "start_at": "2026-12-01",
+      "end_at": null,
+      "time": null,
+      "location": "미국 라스베이거스",
+      "description": "맷 가먼 AWS CEO가 기조연설에 나서며 샘 올트먼 오픈AI CEO도 연사로 참여해 신규 AI·클라우드 서비스를 발표합니다.",
+      "tags": [
+        "클라우드",
+        "AI",
+        "AWS",
+        "오픈AI"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-16",
+      "title": "2027 SW산업전망 컨퍼런스",
+      "organizer": "과학기술정보통신부·소프트웨어정책연구소(SPRi)",
+      "start_at": "2026-12-01",
+      "end_at": null,
+      "time": null,
+      "location": "서울 코엑스",
+      "description": "'에이전틱 AI 시대, SW 산업의 미래'를 주제로 SW 산업 구조 변화와 피지컬 AI 발전 방향 등을 전망하는 컨퍼런스가 열립니다.",
+      "tags": [
+        "공공SW",
+        "AI",
+        "과학기술정보통신부"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-17",
+      "title": "2026 AX 컨퍼런스",
+      "organizer": "벤처기업협회",
+      "start_at": "2026-12-01",
+      "end_at": null,
+      "time": null,
+      "location": "서울 송파구 롯데월드타워",
+      "description": "벤처기업협회가 정부의 AI 전환(AX) 정책 방향과 기업 현장 도입·확산 방안을 논의하는 컨퍼런스를 개최합니다.",
+      "tags": [
+        "AI",
+        "AX",
+        "벤처기업협회"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-21",
+      "title": "오스코텍 임시주주총회",
+      "organizer": "오스코텍",
+      "start_at": "2026-12-01",
+      "end_at": null,
+      "time": "09:00",
+      "location": "경기도 분당 코리아바이오파크 지하1층 강당",
+      "description": "오스코텍이 정관 변경과 이사·감사 선임 등을 안건으로 하는 임시주주총회를 개최합니다.",
+      "tags": [
+        "바이오",
+        "오스코텍",
+        "주주총회"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-03",
+      "title": "삼성전자 출신 피고인 CXMT 기술유출 혐의 1심·항소심 공판",
+      "organizer": null,
+      "start_at": "2026-12-02",
+      "end_at": "2026-12-03",
+      "time": null,
+      "location": null,
+      "description": "D램 기술을 중국 CXMT로 유출한 혐의를 받는 삼성전자 출신 피고인들에 대한 1심과 항소심 공판이 열리며, 세정 공정 담당자에게 최대 징역 15년이 구형됐습니다.",
+      "tags": [
+        "반도체",
+        "삼성전자",
+        "CXMT"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-06",
+      "title": "2027년도 예산안 국회 본회의 처리 법정시한",
+      "organizer": "국회",
+      "start_at": "2026-12-02",
+      "end_at": null,
+      "time": null,
+      "location": "국회",
+      "description": "2027년도 예산안의 국회 본회의 처리 법정시한으로, 시한을 넘기면 예산안이 자동 부의됩니다.",
+      "tags": [
+        "공공",
+        "국회",
+        "예산"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-11",
+      "title": "2026 월드웹툰페스티벌(WEFE 2026)",
+      "organizer": "문화체육관광부·한국콘텐츠진흥원",
+      "start_at": "2026-12-02",
+      "end_at": "2026-12-06",
+      "time": null,
+      "location": "코엑스 B홀 및 스타필드 코엑스몰",
+      "description": "웹툰 전시와 팝업스토어, 무대 프로그램 등을 선보이는 월드웹툰페스티벌이 개최되며 특별 기획전시 'INTO THE SCROLL'이 진행됩니다.",
+      "tags": [
+        "웹툰",
+        "콘텐츠",
+        "문화체육관광부"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-18",
+      "title": "2026 넷앱 연말 미디어 데이",
+      "organizer": "넷앱",
+      "start_at": "2026-12-02",
+      "end_at": null,
+      "time": null,
+      "location": "서울 강남구",
+      "description": "넷앱이 올해 사업을 돌아보고 국내 언론과 소통하는 연말 미디어 데이를 개최합니다.",
+      "tags": [
+        "클라우드",
+        "AI",
+        "넷앱"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-22",
+      "title": "2026년 통합돌봄 우수 실천 및 학술 활동 시상식·성과공유 포럼",
+      "organizer": "재단법인 돌봄과 미래",
+      "start_at": "2026-12-02",
+      "end_at": null,
+      "time": "14:00",
+      "location": "유한양행 본사 4층 대연수실",
+      "description": "지역 통합돌봄 우수 실천 지자체와 학술 논문에 대한 시상식과 성과공유 포럼이 열립니다.",
+      "tags": [
+        "공공",
+        "복지",
+        "보건복지부"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-02",
+      "title": "젠슨 황 엔비디아 CEO, 美 상원 은행위원회 청문회 출석",
+      "organizer": "미국 상원 은행위원회",
+      "start_at": "2026-12-03",
+      "end_at": null,
+      "time": null,
+      "location": "미국",
+      "description": "젠슨 황 CEO가 미국 첨단 기술 수출통제 정책을 감독하는 상원 은행위원회 청문회에 출석합니다.",
+      "tags": [
+        "반도체",
+        "AI",
+        "엔비디아"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-04",
+      "title": "더 뉴 BMW X5 사전예약 마감",
+      "organizer": "BMW코리아",
+      "start_at": "2026-12-03",
+      "end_at": null,
+      "time": null,
+      "location": null,
+      "description": "BMW코리아가 5세대 완전변경 모델 더 뉴 BMW X5의 사전예약을 12월 3일까지 진행합니다.",
+      "tags": [
+        "자동차",
+        "BMW"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-19",
+      "title": "제논 IPO 기자간담회",
+      "organizer": "제논",
+      "start_at": "2026-12-03",
+      "end_at": null,
+      "time": null,
+      "location": "서울 여의도 콘래드호텔",
+      "description": "제논이 기업용 AX 플랫폼 '제노스'와 AI 에이전트 포털 '제나' 등 사업 경쟁력과 상장 후 성장 전략을 소개하는 IPO 기자간담회를 개최합니다.",
+      "tags": [
+        "AI",
+        "IPO",
+        "제논"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-20",
+      "title": "에버퓨어 연말 미디어 데이",
+      "organizer": "에버퓨어",
+      "start_at": "2026-12-03",
+      "end_at": null,
+      "time": null,
+      "location": "서울 강남구 치폴라로쏘",
+      "description": "에버퓨어 코리아가 올해 사업 성과와 2027년 데이터 인프라 전망을 발표하는 연말 미디어 데이를 개최합니다.",
+      "tags": [
+        "데이터센터",
+        "에버퓨어"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261129-12",
+      "title": "AGF2026",
+      "organizer": null,
+      "start_at": "2026-12-04",
+      "end_at": "2026-12-06",
+      "time": null,
+      "location": "킨텍스 1전시장",
+      "description": "애니메이션·게임 등 서브컬처 콘텐츠 행사인 AGF2026이 킨텍스에서 개최됩니다.",
+      "tags": [
+        "콘텐츠",
+        "게임"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
+      "created_at": "2026-11-30T03:53:40.209142+00:00"
     }
   ]
 }
