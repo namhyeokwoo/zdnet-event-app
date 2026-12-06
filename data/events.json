@@ -1,270 +1,11 @@
 {
   "source_article": {
-    "url": "https://zdnet.co.kr/view/?no=20261129143409",
-    "title": "[ZD브리핑] SK하이닉스·엔비디아 미래는?",
-    "published_at": "2026-11-29T17:30:00+09:00"
+    "url": "https://zdnet.co.kr/view/?no=20261206123836",
+    "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+    "published_at": "2026-12-06T12:39:00+09:00"
   },
-  "generated_at": "2026-11-30T03:53:40.209340+00:00",
+  "generated_at": "2026-12-06T19:27:32.224102+00:00",
   "events": [
-    {
-      "id": "zdb-20251123-07",
-      "title": "블루아카이브 출시 4주년 페스티벌",
-      "organizer": "넥슨코리아",
-      "start_at": "2025-11-29",
-      "end_at": "2025-11-30",
-      "time": null,
-      "location": "일산 킨텍스 제1전시장",
-      "description": "넥슨코리아가 모바일 게임 '블루아카이브' 출시 4주년을 기념하는 오프라인 페스티벌을 개최하며, 클린 예매로 1만4천석이 매진됐다.",
-      "tags": [
-        "게임",
-        "넥슨"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251123111546",
-      "created_at": "2026-08-05T05:37:43.538021+00:00"
-    },
-    {
-      "id": "zdb-20251130-08",
-      "title": "이동통신 주파수 재할당 세부 정책방안 공개설명회",
-      "organizer": "과학기술정보통신부",
-      "start_at": "2025-12-01",
-      "end_at": null,
-      "time": null,
-      "location": null,
-      "description": "내년 이용기간이 종료되는 LTE, 3G 주파수의 재할당 대가와 이용기간을 공개하는 설명회다.",
-      "tags": [
-        "통신",
-        "과학기술정보통신부"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-14",
-      "title": "제26회 SW산업인의 날 기념식",
-      "organizer": "한국인공지능·소프트웨어산업협회(KOSA)",
-      "start_at": "2025-12-01",
-      "end_at": null,
-      "time": null,
-      "location": "양재 엘타워",
-      "description": "KOSA가 SW산업 발전에 기여한 유공자들을 포상하는 기념식을 개최하며 약 250여 명이 참석한다.",
-      "tags": [
-        "공공SW",
-        "KOSA"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-15",
-      "title": "AI 기술 표준화 세미나",
-      "organizer": "한국인공지능산업협회(AIIA)",
-      "start_at": "2025-12-01",
-      "end_at": null,
-      "time": null,
-      "location": "양재 엘타워",
-      "description": "AIIA가 AI 기술 표준화의 추진 방향과 R&D 연계 방안을 논의하는 세미나를 개최한다.",
-      "tags": [
-        "AI",
-        "AIIA"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-16",
-      "title": "아크릴 미디어 간담회",
-      "organizer": "아크릴",
-      "start_at": "2025-12-01",
-      "end_at": null,
-      "time": null,
-      "location": "서울 여의도 콘래드호텔",
-      "description": "기업공개를 앞둔 아크릴이 AX 플랫폼 조나단과 헬스케어 AI 플랫폼 나디아 중심 사업 전략을 소개한다.",
-      "tags": [
-        "AI",
-        "아크릴"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-17",
-      "title": "오픈소스 정책 정비 정책토론회",
-      "organizer": "황정아 의원실",
-      "start_at": "2025-12-01",
-      "end_at": null,
-      "time": null,
-      "location": "서울 여의도 국회 의원회관 제1세미나실",
-      "description": "한국의 AI 경쟁력 도약을 위한 오픈소스 정책 정비를 주제로 정책토론회가 열린다.",
-      "tags": [
-        "AI",
-        "오픈소스"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-18",
-      "title": "AWS 리인벤트 2025",
-      "organizer": "아마존웹서비스(AWS)",
-      "start_at": "2025-12-01",
-      "end_at": "2025-12-05",
-      "time": null,
-      "location": "미국 라스베이거스",
-      "description": "AWS가 AI 인프라와 엔터프라이즈 전략 전반의 대규모 업데이트를 발표하는 연례 컨퍼런스다.",
-      "tags": [
-        "클라우드",
-        "AI",
-        "AWS"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-30",
-      "title": "공공의료 예산 확대 촉구 기자회견",
-      "organizer": "보건의료노조",
-      "start_at": "2025-12-01",
-      "end_at": null,
-      "time": "13:00",
-      "location": "국회 정문앞",
-      "description": "보건의료노조가 공공의료 확충 예산 확대와 국회 본회의 통과를 촉구하는 기자회견을 개최한다.",
-      "tags": [
-        "공공정책",
-        "보건의료노조"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-31",
-      "title": "AI 사이버 디펜스 콘테스트(ACDC)",
-      "organizer": "과학기술정보통신부",
-      "start_at": "2025-12-01",
-      "end_at": "2025-12-02",
-      "time": null,
-      "location": "코엑스 그랜드볼룸",
-      "description": "KISA와 KISIA가 공동 주관하는 화이트해커 경쟁 대회로 AI 사이버보안 패러다임 변화를 선도한다.",
-      "tags": [
-        "보안",
-        "AI",
-        "KISA"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-02",
-      "title": "석유화학 특별법 국회 본회의 상정",
-      "organizer": "국회",
-      "start_at": "2025-12-02",
-      "end_at": null,
-      "time": null,
-      "location": "국회",
-      "description": "업계 구조조정을 위한 법적 근거인 석유화학 특별법이 국회 본회의에 상정될 예정이다.",
-      "tags": [
-        "공공정책",
-        "석유화학"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-09",
-      "title": "미디어콘텐츠 산업 체질 개선 포럼(5회)",
-      "organizer": "디지털미래연구소",
-      "start_at": "2025-12-02",
-      "end_at": null,
-      "time": null,
-      "location": "국회의원회관",
-      "description": "글로벌 정책 변화에 따른 국내 콘텐츠 산업 대응 방안을 주제로 한민수 의원과 디지털미래연구소가 포럼을 개최한다.",
-      "tags": [
-        "콘텐츠",
-        "디지털미래연구소"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-19",
-      "title": "2026 SW산업 전망 컨퍼런스",
-      "organizer": "소프트웨어정책연구소(SPRi)",
-      "start_at": "2025-12-02",
-      "end_at": null,
-      "time": null,
-      "location": "서울 코엑스",
-      "description": "과기정통부와 SPRi가 AI 기반 산업 구조 변화와 SW 생태계 변화를 전망하는 컨퍼런스를 개최한다.",
-      "tags": [
-        "공공SW",
-        "AI",
-        "SPRi"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-20",
-      "title": "딥엘 기자간담회",
-      "organizer": "딥엘",
-      "start_at": "2025-12-02",
-      "end_at": null,
-      "time": null,
-      "location": "그랜드 인터컨티넨탈 서울 파르나스",
-      "description": "딥엘 CEO가 방한해 자율형 AI 에이전트 솔루션 '딥엘 에이전트' 등 신기술을 발표한다.",
-      "tags": [
-        "AI",
-        "딥엘"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-27",
-      "title": "알스퀘어 애널리틱스 1주년 기자간담회",
-      "organizer": "알스퀘어",
-      "start_at": "2025-12-02",
-      "end_at": null,
-      "time": null,
-      "location": "더 플라자호텔 서울",
-      "description": "알스퀘어가 RA 출시 1주년을 맞아 성과와 2026년 상업용 부동산 시장 전망을 공유한다.",
-      "tags": [
-        "프롭테크",
-        "알스퀘어"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251109-17",
-      "title": "2025년 글로벌 개인정보보호 웨비나(2회차)",
-      "organizer": "개인정보보호위원회·한국인터넷진흥원(KISA)",
-      "start_at": "2025-12-03",
-      "end_at": null,
-      "time": null,
-      "location": null,
-      "description": "한·EU 동등성 인정 제도 관련 EU 정책을 중심으로 설명하는 웨비나 2회차가 열린다.",
-      "tags": [
-        "개인정보보호",
-        "공공SW",
-        "KISA"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251109112417",
-      "created_at": "2026-08-05T05:36:02.316490+00:00"
-    },
     {
       "id": "zdb-20251130-07",
       "title": "아이렉스(iREX) 2025",
@@ -283,42 +24,6 @@
       "created_at": "2026-08-05T05:38:47.763252+00:00"
     },
     {
-      "id": "zdb-20251130-13",
-      "title": "바이낸스 블록체인 위크 2025",
-      "organizer": "바이낸스",
-      "start_at": "2025-12-03",
-      "end_at": "2025-12-04",
-      "time": null,
-      "location": "아랍에미리트 두바이 코카콜라 아레나",
-      "description": "글로벌 가상자산 거래소 바이낸스가 마이클 세일러, 브래드 갈링하우스 등이 참석하는 블록체인 행사를 개최한다.",
-      "tags": [
-        "블록체인",
-        "가상자산",
-        "바이낸스"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-21",
-      "title": "ECS텔레콤·나이스 AI CX 혁신 기자간담회",
-      "organizer": "ECS텔레콤",
-      "start_at": "2025-12-03",
-      "end_at": null,
-      "time": null,
-      "location": "서울 용산드래곤시티",
-      "description": "ECS텔레콤이 나이스와 함께 AI 기반 컨택센터 적용 사례와 CX 혁신 전략을 발표한다.",
-      "tags": [
-        "AI",
-        "컨택센터",
-        "ECS텔레콤"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
       "id": "zdb-20251130-04",
       "title": "월드 하이드로젠 엑스포(World Hydrogen EXPO)",
       "organizer": null,
@@ -330,159 +35,6 @@
       "tags": [
         "수소산업",
         "킨텍스"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-05",
-      "title": "H2 비즈니스 파트너십 페어",
-      "organizer": null,
-      "start_at": "2025-12-04",
-      "end_at": "2025-12-05",
-      "time": null,
-      "location": "일산 킨텍스",
-      "description": "기술·투자 설명회와 해외 바이어 1대1 상담회를 통해 국내 수소 기업의 글로벌 판로 확대를 지원한다.",
-      "tags": [
-        "수소산업"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-12",
-      "title": "게임 불법 사설 서버 피해와 대책 세미나",
-      "organizer": "한국게임미디어협회",
-      "start_at": "2025-12-04",
-      "end_at": null,
-      "time": null,
-      "location": "서울 강남구 삼성동 OPGG 1층",
-      "description": "한국게임미디어협회와 한국게임정책자율기구가 게임 불법 사설 서버 문제를 집중 조명하고 해결책을 논의하는 세미나를 개최한다.",
-      "tags": [
-        "게임",
-        "보안"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-22",
-      "title": "오픈AI코리아 기자간담회",
-      "organizer": "오픈AI코리아",
-      "start_at": "2025-12-04",
-      "end_at": null,
-      "time": null,
-      "location": "서울",
-      "description": "오픈AI코리아 대표가 국내 AI 전환 방안과 국내 활동방향을 발표한다.",
-      "tags": [
-        "AI",
-        "오픈AI"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-23",
-      "title": "PTC 이노베이션 익스체인지 2025 기자간담회",
-      "organizer": "PTC",
-      "start_at": "2025-12-04",
-      "end_at": null,
-      "time": null,
-      "location": "서울 강남구 조선 팰리스 서울 강남",
-      "description": "PTC가 올해 주요 성과와 AI 로드맵, 새로운 비전을 발표한다.",
-      "tags": [
-        "AI",
-        "PTC"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-24",
-      "title": "유아이패스 포스트 퓨전 기자간담회",
-      "organizer": "유아이패스",
-      "start_at": "2025-12-04",
-      "end_at": null,
-      "time": null,
-      "location": "서울 강남 한국지사 오피스",
-      "description": "유아이패스가 퓨전 2025 컨퍼런스 주요 내용과 AI 에이전트 실습 워크숍을 진행한다.",
-      "tags": [
-        "AI",
-        "유아이패스"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-32",
-      "title": "2025년 사이버보안 정책 포럼 워크숍",
-      "organizer": "한국정보보호학회",
-      "start_at": "2025-12-04",
-      "end_at": null,
-      "time": null,
-      "location": "서울 페럼타워",
-      "description": "AI 대전환 시대 사이버보안 정책이 나아갈 방향을 주제로 전문가들이 주제 발표와 패널 토의를 진행한다.",
-      "tags": [
-        "보안",
-        "AI",
-        "한국정보보호학회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-01",
-      "title": "갤럭시 Z 트라이폴드 출시",
-      "organizer": "삼성전자",
-      "start_at": "2025-12-05",
-      "end_at": null,
-      "time": null,
-      "location": null,
-      "description": "삼성전자가 두 번 접는 트라이폴드폰 갤럭시 Z 트라이폴드를 출시하며, 가격은 약 3천 달러(400만원대 중반)로 예상된다.",
-      "tags": [
-        "스마트폰",
-        "삼성전자"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-03",
-      "title": "기아 창립 80주년 기념행사",
-      "organizer": "기아",
-      "start_at": "2025-12-05",
-      "end_at": null,
-      "time": null,
-      "location": "경기 용인시 처인구 비전스퀘어",
-      "description": "기아가 창립 80주년을 기념해 브랜드 헤리티지를 조명하는 행사를 개최하며 약 400여 명이 참석한다.",
-      "tags": [
-        "자동차",
-        "기아"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-06",
-      "title": "세계수소산업연합회(GHIAA) 총회",
-      "organizer": "세계수소산업연합회",
-      "start_at": "2025-12-05",
-      "end_at": null,
-      "time": null,
-      "location": "일산 킨텍스",
-      "description": "회원국 간 수소산업 협력 성과를 공유하고 공동사업 추진 방향을 논의한다.",
-      "tags": [
-        "수소산업",
-        "GHIAA"
       ],
       "source": "zdbriefing",
       "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
@@ -517,93 +69,6 @@
       "tags": [
         "게임",
         "서브컬처"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-25",
-      "title": "클루커스 타운홀 미팅",
-      "organizer": "클루커스",
-      "start_at": "2025-12-05",
-      "end_at": null,
-      "time": null,
-      "location": "서울 강남구 엘타워",
-      "description": "클루커스가 조직 비전과 내년 사업 계획을 공유하는 타운홀 미팅을 개최한다.",
-      "tags": [
-        "클라우드",
-        "클루커스"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-26",
-      "title": "클라우드 기반 인프라 혁신 전략 토론회",
-      "organizer": "한국클라우드산업협회(KACI)",
-      "start_at": "2025-12-05",
-      "end_at": null,
-      "time": null,
-      "location": "국회의사당 의원회관",
-      "description": "KACI가 국회의원들과 함께 공공 디지털 인프라 정책 진단 및 제도 혁신 전략을 논의한다.",
-      "tags": [
-        "클라우드",
-        "공공SW",
-        "KACI"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-28",
-      "title": "기고만장 원더랜드 송년회",
-      "organizer": "기고만장",
-      "start_at": "2025-12-05",
-      "end_at": null,
-      "time": null,
-      "location": "성수 상상플래닛",
-      "description": "HR 커뮤니티 기고만장이 강연, 네트워크존, 브랜드존 등으로 구성된 8년째 송년 행사를 개최한다.",
-      "tags": [
-        "HR",
-        "기고만장"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-29",
-      "title": "핸드메이드 어워드 2025",
-      "organizer": "백패커",
-      "start_at": "2025-12-05",
-      "end_at": null,
-      "time": null,
-      "location": "플렌티 컨벤션",
-      "description": "아이디어스 운영사 백패커가 핸드메이드 분야 우수 작가를 시상하고 내년도 사업 비전을 발표한다.",
-      "tags": [
-        "커머스",
-        "백패커"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
-      "created_at": "2026-08-05T05:38:47.763252+00:00"
-    },
-    {
-      "id": "zdb-20251130-33",
-      "title": "시큐어코리아 2025",
-      "organizer": "한국해킹보안협회",
-      "start_at": "2025-12-05",
-      "end_at": null,
-      "time": null,
-      "location": "국회 의원회관 제1소회의실",
-      "description": "AI 보안, 가상자산 범죄 대응 방안 등을 주제로 한 시상식 및 발표 행사가 16번째로 개최된다.",
-      "tags": [
-        "보안",
-        "가상자산",
-        "한국해킹보안협회"
       ],
       "source": "zdbriefing",
       "source_url": "https://zdnet.co.kr/view/?no=20251130120223",
@@ -5021,6 +4486,335 @@
       "source": "zdbriefing",
       "source_url": "https://zdnet.co.kr/view/?no=20261129143409",
       "created_at": "2026-11-30T03:53:40.209142+00:00"
+    },
+    {
+      "id": "zdb-20261206-07",
+      "title": "CGV여의도 SCREENX LED관 오픈",
+      "organizer": "CGV",
+      "start_at": "2026-12-07",
+      "end_at": null,
+      "time": null,
+      "location": "서울 여의도 CGV여의도",
+      "description": "CGV가 국내 최초로 자체발광 LED 화면을 적용한 SCREENX LED관을 여의도점에 오픈한다.",
+      "tags": [
+        "영화",
+        "스크린엑스",
+        "CGV"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-08",
+      "title": "씨네드쉐프 용산 SCREENX LUX관 오픈",
+      "organizer": "씨네드쉐프",
+      "start_at": "2026-12-07",
+      "end_at": null,
+      "time": null,
+      "location": "서울 용산 씨네드쉐프",
+      "description": "씨네드쉐프 용산점에 270도 파노라마 스크린과 프리미엄 리클라이너를 결합한 SCREENX LUX관이 선보인다.",
+      "tags": [
+        "영화",
+        "스크린엑스"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-04",
+      "title": "6G 비전 페스트 2026",
+      "organizer": "정보통신기획평가원·6G포럼",
+      "start_at": "2026-12-08",
+      "end_at": "2026-12-11",
+      "time": null,
+      "location": "인천 송도컨벤시아",
+      "description": "통신 3사와 삼성전자, 에릭슨, 노키아 등이 참여해 6G 핵심 기술과 AI 적용 무선접속망, 피지컬 AI 등을 전시하는 행사가 나흘간 열린다.",
+      "tags": [
+        "6G",
+        "통신",
+        "과학기술정보통신부",
+        "SK텔레콤",
+        "KT",
+        "LG유플러스",
+        "삼성전자"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-05",
+      "title": "모바일 코리아 2026",
+      "organizer": null,
+      "start_at": "2026-12-08",
+      "end_at": "2026-12-11",
+      "time": null,
+      "location": "인천 송도컨벤시아",
+      "description": "6G 비전 페스트와 함께 열리는 국제 컨퍼런스로 6G 국제표준과 각국 정책을 논의하며, 11일에는 AI 기반 차세대 네트워크 설계·운영을 다룬다.",
+      "tags": [
+        "6G",
+        "통신",
+        "AI"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-06",
+      "title": "대한민국 국제지상군방위산업전(K-DEX 2026)",
+      "organizer": "한국방위산업진흥회·대한민국육군협회·한국방위산업MICE협회",
+      "start_at": "2026-12-08",
+      "end_at": "2026-12-11",
+      "time": null,
+      "location": "경기 고양시 킨텍스 제2전시장",
+      "description": "KADEX와 DX KOREA를 통합한 첫 방산전시회로 국내외 약 580개 기업이 참가해 AI·로봇·무인체계 등 첨단 국방 기술을 선보인다.",
+      "tags": [
+        "국방",
+        "AI",
+        "방산"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-10",
+      "title": "게임업계 규제합리화를 위한 간담회",
+      "organizer": "한국게임산업협회",
+      "start_at": "2026-12-08",
+      "end_at": null,
+      "time": null,
+      "location": null,
+      "description": "규제합리화위원회 주최, 한국게임산업협회 주관으로 게임산업 현장의 규제 개선 필요사항을 논의하는 간담회가 열린다.",
+      "tags": [
+        "게임",
+        "규제",
+        "한국게임산업협회"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-17",
+      "title": "배터리산업 국내 생산기반 강화를 위한 실효적 지원방안 토론회",
+      "organizer": null,
+      "start_at": "2026-12-08",
+      "end_at": null,
+      "time": null,
+      "location": "국회",
+      "description": "배터리 국내생산세액공제 제도의 실효성을 높이기 위한 방안을 기업과 정부부처가 논의하는 토론회가 국회에서 열린다.",
+      "tags": [
+        "배터리",
+        "공공정책"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-18",
+      "title": "현명한 선택 캠페인 심포지엄 2026",
+      "organizer": "국민건강보험공단·대한민국의학한림원",
+      "start_at": "2026-12-08",
+      "end_at": null,
+      "time": null,
+      "location": "가톨릭대학교 은평성모병원",
+      "description": "현명한 선택 캠페인 도입 10주년을 맞아 성과를 되돌아보고 의료서비스 적정성에 대한 토론을 진행하는 심포지엄이 열린다.",
+      "tags": [
+        "의료",
+        "공공",
+        "국민건강보험공단"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-03",
+      "title": "브로드컴 2026회계연도 4분기 실적 발표",
+      "organizer": "브로드컴",
+      "start_at": "2026-12-09",
+      "end_at": null,
+      "time": null,
+      "location": null,
+      "description": "브로드컴이 2026회계연도 4분기 실적을 발표하며, 혹 탄 CEO가 제시한 2028회계연도 AI 매출 목표 달성 가능성이 주목된다.",
+      "tags": [
+        "반도체",
+        "AI",
+        "브로드컴"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-11",
+      "title": "ACRYL NEXT 2026",
+      "organizer": "아크릴",
+      "start_at": "2026-12-09",
+      "end_at": null,
+      "time": null,
+      "location": "서울 강남구 GS타워 아모리스홀",
+      "description": "아크릴이 AWS, 메가존클라우드, 퓨리오사AI 및 주요 병원들과 함께 AI 인프라 동향과 의료 현장 AI 전환 사례를 공유하는 행사를 연다.",
+      "tags": [
+        "AI",
+        "의료AI",
+        "아크릴",
+        "AWS"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-12",
+      "title": "AI 비전 나이트 2026",
+      "organizer": "에스넷그룹·델테크놀로지스",
+      "start_at": "2026-12-09",
+      "end_at": null,
+      "time": null,
+      "location": "서울 서초구 JW 메리어트 호텔 서울",
+      "description": "에스넷그룹이 델테크놀로지스와 함께 AI 인프라 포트폴리오와 기업 AI 도입 전략을 공유하는 연말 비즈니스 세미나를 개최한다.",
+      "tags": [
+        "AI",
+        "델테크놀로지스",
+        "에스넷그룹"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-14",
+      "title": "2026년 하반기 침해사고 정보공유 세미나",
+      "organizer": "한국인터넷진흥원",
+      "start_at": "2026-12-09",
+      "end_at": null,
+      "time": null,
+      "location": "서울 강남구 포스코타워 역삼",
+      "description": "한국인터넷진흥원이 침해사고 최신 동향과 대응 방안을 공유하는 세미나를 플레인비트 주관으로 개최한다.",
+      "tags": [
+        "보안",
+        "KISA",
+        "플레인비트"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-15",
+      "title": "2026 정보보호산업인의 밤",
+      "organizer": "과학기술정보통신부·한국정보보호산업협회",
+      "start_at": "2026-12-09",
+      "end_at": null,
+      "time": null,
+      "location": "서울 서초구 엘타워",
+      "description": "정보보호산업계와 정부, 학계가 모여 AX 시대 정보보호산업 성장을 위해 뜻을 모으는 행사가 열린다.",
+      "tags": [
+        "보안",
+        "정보보호",
+        "과학기술정보통신부"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-01",
+      "title": "AI & 클라우드 컨퍼런스 2026(ACC 2026)",
+      "organizer": null,
+      "start_at": "2026-12-10",
+      "end_at": null,
+      "time": null,
+      "location": "서울 중구 서울신라호텔",
+      "description": "델 테크놀로지스, 구글 클라우드, 센드버드코리아, 한국마이크로소프트 등이 참석해 AI·클라우드 투자를 사업 성과로 연결하는 실행 전략을 다루는 행사가 열린다.",
+      "tags": [
+        "AI",
+        "클라우드",
+        "델테크놀로지스",
+        "구글클라우드",
+        "한국마이크로소프트"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-02",
+      "title": "젠슨 황 미 하원 정보위원회 비공개 기밀 청문회 출석",
+      "organizer": "미 하원 정보위원회",
+      "start_at": "2026-12-10",
+      "end_at": null,
+      "time": null,
+      "location": "미국 워싱턴 D.C.",
+      "description": "젠슨 황 엔비디아 CEO가 메가스피드 관련 의혹 등을 두고 미 하원 정보위원회 비공개 기밀 청문회에 출석한다.",
+      "tags": [
+        "반도체",
+        "AI",
+        "엔비디아"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-09",
+      "title": "강유정 문체부 장관 후보자 인사청문회",
+      "organizer": "국회",
+      "start_at": "2026-12-11",
+      "end_at": null,
+      "time": null,
+      "location": "국회",
+      "description": "강유정 문화체육관광부 장관 후보자에 대한 인사청문회가 열려 정책 현안과 재산 신고 누락 등 의혹이 다뤄질 예정이다.",
+      "tags": [
+        "공공",
+        "문체부",
+        "게임"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-13",
+      "title": "한국AI서비스학회 2026 학술대회 및 서비스강국코리아 2026 그랜드컨퍼런스",
+      "organizer": "한국AI서비스학회",
+      "start_at": "2026-12-11",
+      "end_at": null,
+      "time": null,
+      "location": "서울 강남구 한국과학기술회관",
+      "description": "한국AI서비스학회와 추진기관들이 AI서비스강국코리아 추진본부 발족과 'AI서비스 G1 대한민국' 비전을 선포하는 컨퍼런스를 연다.",
+      "tags": [
+        "AI",
+        "공공SW",
+        "한국AI서비스학회"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
+    },
+    {
+      "id": "zdb-20261206-16",
+      "title": "한국정보보호학회 송년회 및 정기총회",
+      "organizer": "한국정보보호학회",
+      "start_at": "2026-12-11",
+      "end_at": null,
+      "time": null,
+      "location": "서울 송파구 롯데호텔월드",
+      "description": "설립 36주년을 맞은 한국정보보호학회가 송년회와 정기총회를 개최한다.",
+      "tags": [
+        "보안",
+        "정보보호",
+        "한국정보보호학회"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "created_at": "2026-12-06T19:27:32.223910+00:00"
     }
   ]
 }
