@@ -1,65 +1,11 @@
 {
   "source_article": {
-    "url": "https://zdnet.co.kr/view/?no=20261220122833",
-    "title": "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표",
-    "published_at": "2026-12-20T12:38:00+09:00"
+    "url": "https://zdnet.co.kr/view/?no=20261227120019",
+    "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각",
+    "published_at": "2026-12-27T12:26:00+09:00"
   },
-  "generated_at": "2026-12-20T16:16:44.558129+00:00",
+  "generated_at": "2026-12-27T17:28:40.613494+00:00",
   "events": [
-    {
-      "id": "zdb-20251221-01",
-      "title": "산업부 장관, 주요 석유화학 기업 CEO 간담회",
-      "organizer": "산업통상부",
-      "start_at": "2025-12-22",
-      "end_at": null,
-      "time": null,
-      "location": null,
-      "description": "김정관 산업통상부 장관이 LG화학, 롯데케미칼, HD현대케미칼, SK지오센트릭, 에쓰오일 등 10개 주요 석유화학 기업 CEO들과 간담회를 갖고 산업 구조조정 후속 방향성을 논의한다.",
-      "tags": [
-        "석유화학",
-        "산업통상부",
-        "LG화학",
-        "롯데케미칼"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
-      "created_at": "2026-08-05T05:41:13.934604+00:00"
-    },
-    {
-      "id": "zdb-20251221-03",
-      "title": "허위조작정보 근절법 국회 본회의 상정",
-      "organizer": "더불어민주당",
-      "start_at": "2025-12-22",
-      "end_at": null,
-      "time": null,
-      "location": "국회",
-      "description": "정보통신망법 개정안인 허위조작정보 근절법이 국회 본회의에 상정될 예정이며 국민의힘은 필리버스터를 예고했다.",
-      "tags": [
-        "미디어정책",
-        "국회",
-        "더불어민주당"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
-      "created_at": "2026-08-05T05:41:13.934604+00:00"
-    },
-    {
-      "id": "zdb-20251221-05",
-      "title": "다크패턴 디지털 이용자 권리보장 정책토론회",
-      "organizer": "디지털미래연구소",
-      "start_at": "2025-12-22",
-      "end_at": null,
-      "time": null,
-      "location": "서울 여의도 전경련회관",
-      "description": "다크패턴으로 인한 디지털 이용자 권리보장과 피해예방을 주제로 최경진 가천대 교수 기조강연과 규제 방식에 대한 주제발표가 진행된다.",
-      "tags": [
-        "디지털정책",
-        "소비자보호"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
-      "created_at": "2026-08-05T05:41:13.934604+00:00"
-    },
     {
       "id": "zdb-20251221-06",
       "title": "'카페 메이플스토리' 팝업스토어 운영",
@@ -73,95 +19,6 @@
         "게임",
         "넥슨",
         "팝업스토어"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
-      "created_at": "2026-08-05T05:41:13.934604+00:00"
-    },
-    {
-      "id": "zdb-20251221-08",
-      "title": "제약바이오산업계 약가개편 강행 관련 긴급 기자회견",
-      "organizer": "제약바이오산업 발전을 위한 약가제도 개편 비상대책위원회",
-      "start_at": "2025-12-22",
-      "end_at": null,
-      "time": "15:00",
-      "location": "한국제약바이오협회 4층 대강당",
-      "description": "비대위가 정부의 약가개편 강행에 대한 산업계 입장문과 예측 피해규모 추산안을 발표하는 긴급 기자회견을 연다.",
-      "tags": [
-        "제약바이오",
-        "약가정책"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
-      "created_at": "2026-08-05T05:41:13.934604+00:00"
-    },
-    {
-      "id": "zdb-20251221-09",
-      "title": "간병노동자 건강실태결과 및 처우개선 방안 국회 토론회",
-      "organizer": "국회",
-      "start_at": "2025-12-22",
-      "end_at": null,
-      "time": "14:00",
-      "location": "국회의원회관 제1간담회실",
-      "description": "간병노동자 건강 실태조사 결과 발표와 건강권 보호 실행 정책 제안을 주제로 국회 토론회가 열린다.",
-      "tags": [
-        "노동정책",
-        "국회",
-        "보건"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
-      "created_at": "2026-08-05T05:41:13.934604+00:00"
-    },
-    {
-      "id": "zdb-20251221-04",
-      "title": "허위조작정보 근절법 필리버스터 토론 종결 및 법안 처리",
-      "organizer": "국회",
-      "start_at": "2025-12-23",
-      "end_at": null,
-      "time": null,
-      "location": "국회",
-      "description": "무제한 토론(필리버스터) 24시간이 지난 뒤 범여권이 토론을 종결하고 허위조작정보 근절법 처리에 나설 것으로 예상된다.",
-      "tags": [
-        "미디어정책",
-        "국회"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
-      "created_at": "2026-08-05T05:41:13.934604+00:00"
-    },
-    {
-      "id": "zdb-20251221-10",
-      "title": "정보보호ISC 2025 정보보호 인재포럼",
-      "organizer": "한국정보보호학회",
-      "start_at": "2025-12-23",
-      "end_at": null,
-      "time": null,
-      "location": "과학기술컨벤션센터 지하 1층 프리미언 중회의실",
-      "description": "정보보호ISC 사업 성과와 산업계 수요를 공유하며 정보보호 인력 정책 방향을 논의하는 포럼으로, SK쉴더스와 씨드젠 관계자가 발표한다.",
-      "tags": [
-        "정보보호",
-        "보안",
-        "한국정보보호학회",
-        "SK쉴더스"
-      ],
-      "source": "zdbriefing",
-      "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
-      "created_at": "2026-08-05T05:41:13.934604+00:00"
-    },
-    {
-      "id": "zdb-20251221-02",
-      "title": "2025년 하반기 국회 우주항공산업발전포럼",
-      "organizer": "국회 우주항공산업발전포럼·한국우주항공산업협회",
-      "start_at": "2025-12-24",
-      "end_at": null,
-      "time": null,
-      "location": "서울 중구 한국프레스센터 서울클럽홀",
-      "description": "초소형위성 사업의 양산·산업화 방향과 우주항공 산업 생태계 구축 방안을 논의하는 포럼이 개최된다.",
-      "tags": [
-        "우주항공",
-        "공공정책",
-        "국회"
       ],
       "source": "zdbriefing",
       "source_url": "https://zdnet.co.kr/view/?no=20251221142455",
@@ -4950,6 +4807,25 @@
       "created_at": "2026-12-20T16:16:44.557965+00:00"
     },
     {
+      "id": "zdb-20261227-01",
+      "title": "미국 상원, 반도체 수출통제 현대화법안 통과",
+      "organizer": "미국 상원",
+      "start_at": "2026-12-20",
+      "end_at": null,
+      "time": null,
+      "location": "미국",
+      "description": "미 상원이 중국의 AI 반도체 및 제조장비 확보를 제한하는 '2026년 수출통제 현대화법안'을 만장일치로 통과시켰다.",
+      "tags": [
+        "반도체",
+        "수출통제",
+        "미국",
+        "AI"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
       "id": "zdb-20261220-07",
       "title": "2027년 공공부문 SW·ICT장비·정보보호 수요예보 설명회",
       "organizer": "과학기술정보통신부·행정안전부",
@@ -5019,6 +4895,25 @@
       "source": "zdbriefing",
       "source_url": "https://zdnet.co.kr/view/?no=20261220122833",
       "created_at": "2026-12-20T16:16:44.557965+00:00"
+    },
+    {
+      "id": "zdb-20261227-02",
+      "title": "미국 하원, 반도체 수출통제 현대화법안 통과",
+      "organizer": "미국 하원",
+      "start_at": "2026-12-21",
+      "end_at": null,
+      "time": null,
+      "location": "미국",
+      "description": "미 하원이 상원에 이어 '2026년 수출통제 현대화법안'을 만장일치로 통과시켰다.",
+      "tags": [
+        "반도체",
+        "수출통제",
+        "미국",
+        "AI"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
     },
     {
       "id": "zdb-20261220-11",
@@ -5198,6 +5093,176 @@
       "source": "zdbriefing",
       "source_url": "https://zdnet.co.kr/view/?no=20261220122833",
       "created_at": "2026-12-20T16:16:44.557965+00:00"
+    },
+    {
+      "id": "zdb-20261227-03",
+      "title": "트럼프 대통령, 반도체 수출통제법 서명 의사 표명",
+      "organizer": "미국 백악관",
+      "start_at": "2026-12-24",
+      "end_at": null,
+      "time": null,
+      "location": null,
+      "description": "트럼프 대통령이 AP통신 등에 2026년 수출통제 현대화법안에 서명하겠다는 의사를 밝히며 최첨단 반도체는 보호하되 다른 고성능 반도체는 판매를 허용하겠다는 입장을 내놨다.",
+      "tags": [
+        "반도체",
+        "수출통제",
+        "미국",
+        "트럼프"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
+      "id": "zdb-20261227-04",
+      "title": "국민의힘 의원총회",
+      "organizer": "국민의힘",
+      "start_at": "2026-12-28",
+      "end_at": null,
+      "time": null,
+      "location": null,
+      "description": "국민의힘이 조희대 대법원장 탄핵 추진에 따른 필리버스터 전략과 일몰 법안 처리 방향을 논의하기 위한 의원총회를 연다.",
+      "tags": [
+        "국회",
+        "정치",
+        "국민의힘"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
+      "id": "zdb-20261227-08",
+      "title": "위탁 개인정보 감독 기준 마련 토론회",
+      "organizer": "김형연 의원실",
+      "start_at": "2026-12-28",
+      "end_at": null,
+      "time": "10:00",
+      "location": "국회의원회관 제10간담회의실",
+      "description": "김형연 조국혁신당 의원실이 수탁업체의 개인정보 처리 점검 기준을 마련하기 위한 토론회를 개최하며 최경진 가천대 교수가 발제한다.",
+      "tags": [
+        "개인정보보호",
+        "공공정책",
+        "국회",
+        "가천대학교"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
+      "id": "zdb-20261227-09",
+      "title": "2026년 제2차 해양 및 제조 사이버보안 연구회 워크샵",
+      "organizer": "한국정보보호학회",
+      "start_at": "2026-12-28",
+      "end_at": null,
+      "time": "10:00",
+      "location": "부산국제금융센터(BIFC)Ⅱ 23층 강당",
+      "description": "한국정보보호학회가 LG에너지솔루션 사이버 공격 사례를 계기로 제조·해양 분야 사이버보안 대응 방안을 논의하는 워크숍을 연다.",
+      "tags": [
+        "사이버보안",
+        "제조",
+        "한국정보보호학회",
+        "LG에너지솔루션"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
+      "id": "zdb-20261227-05",
+      "title": "국회 올해 마지막 본회의",
+      "organizer": "대한민국 국회",
+      "start_at": "2026-12-29",
+      "end_at": null,
+      "time": null,
+      "location": "국회의사당",
+      "description": "더불어민주당이 청년고용촉진특별법 등 일몰 법안과 파병 연장 동의안 처리를 추진하는 올해 마지막 국회 본회의가 열린다.",
+      "tags": [
+        "국회",
+        "공공정책",
+        "더불어민주당",
+        "국민의힘"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
+      "id": "zdb-20261227-06",
+      "title": "국회 과방위, 사이버 침해사고 정보보고",
+      "organizer": "국회 과학기술정보방송통신위원회",
+      "start_at": "2026-12-29",
+      "end_at": null,
+      "time": null,
+      "location": "국회",
+      "description": "과방위가 개인정보 유출 등 사이버 침해사고에 대한 정부의 해킹 대응 현황을 점검하는 정보보고 자리를 마련한다.",
+      "tags": [
+        "사이버보안",
+        "공공SW",
+        "국회",
+        "과학기술정보통신부"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
+      "id": "zdb-20261227-07",
+      "title": "단국대 제2회 한복학포럼 '디지털시대 한복의 미래비전'",
+      "organizer": "단국대학교",
+      "start_at": "2026-12-29",
+      "end_at": null,
+      "time": "13:00",
+      "location": "단국대학교 죽전캠퍼스 중재관",
+      "description": "단국대 전통의상학과와 전통복식연구소가 위프코와 함께 AI·3D 기술을 활용한 한복 디지털화와 미래 비전을 논의하는 포럼을 개최한다.",
+      "tags": [
+        "AI",
+        "전통문화",
+        "단국대학교",
+        "위프코"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
+      "id": "zdb-20261227-10",
+      "title": "2026 방산기술보호 워크샵",
+      "organizer": "한국정보보호학회 부채널분석연구회",
+      "start_at": "2026-12-29",
+      "end_at": "2026-12-30",
+      "time": null,
+      "location": "국민대학교",
+      "description": "한국정보보호학회가 방산 자료 유출 사례를 바탕으로 AI 무기체계 보안, 하드웨어 공급망 보안, 안티탬퍼링 등을 다루는 방산기술보호 워크숍을 개최한다.",
+      "tags": [
+        "사이버보안",
+        "방산",
+        "한국정보보호학회",
+        "국민대학교"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
+    },
+    {
+      "id": "zdb-20261227-11",
+      "title": "2026 서울콘 소스서울(Source; Seoul)",
+      "organizer": "서울경제진흥원",
+      "start_at": "2026-12-29",
+      "end_at": "2026-12-31",
+      "time": null,
+      "location": "서울 동대문디자인플라자(DDP)",
+      "description": "서울경제진흥원 주최, 누리하우스 주관으로 글로벌 크리에이터를 활용해 K브랜드의 해외 진출을 지원하는 행사가 DDP에서 열린다.",
+      "tags": [
+        "콘텐츠",
+        "e커머스",
+        "누리하우스",
+        "서울경제진흥원"
+      ],
+      "source": "zdbriefing",
+      "source_url": "https://zdnet.co.kr/view/?no=20261227120019",
+      "created_at": "2026-12-27T17:28:40.613332+00:00"
     }
   ]
 }
